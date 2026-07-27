@@ -23,7 +23,7 @@ An Angular portfolio application built with Angular 18 standalone components.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/angular-developer-portfolio.git
+git clone https://github.com/UmeshDesilva/angular-developer-portfolio.git
 
 # Install dependencies
 npm install
