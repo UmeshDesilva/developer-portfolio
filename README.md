@@ -1,6 +1,7 @@
 # Angular Developer Portfolio
 
-An Angular portfolio application built with Angular 18 standalone components.
+A basic Angular portfolio application built using Angular 18 standalone components.  
+This project is intended for beginners to practice core Angular concepts such as components, data binding, control flow, and image optimization.
 
 ## Features
 
