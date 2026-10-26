@@ -17,7 +17,6 @@ This project is intended for beginners to practice core Angular concepts such as
 
 - Angular 18
 - TypeScript 5
-- Angular CLI
 - CSS3
 
 ## Quick Start
